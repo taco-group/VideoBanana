@@ -4,9 +4,9 @@
 
 Jiayi Zhang<sup>1</sup>, Xiangbo Gao<sup>2</sup>, Vardhan Dongre<sup>3</sup>, Franck Dernoncourt<sup>4</sup>, Ryan A. Rossi<sup>5</sup>, Zhengzhong Tu<sup>2</sup>
 
-<sup>1</sup>University of Wisconsin–Madison &nbsp; <sup>2</sup>Texas A&M University &nbsp; <sup>3</sup>University of Illinois Urbana-Champaign<br><sup>4</sup>Adobe Research &nbsp; <sup>5</sup>Zillow
+<sup>1</sup>The University of Texas at Austin &nbsp; <sup>2</sup>Texas A&M University &nbsp; <sup>3</sup>University of Illinois Urbana-Champaign<br><sup>4</sup>Adobe Research &nbsp; <sup>5</sup>Zillow
 
-[![Paper](https://img.shields.io/badge/arXiv-Paper-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)]()
+[![Paper](https://img.shields.io/badge/arXiv-Paper-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.35928)
 [![Project Page](https://img.shields.io/badge/Project-Page-5f91eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jiayizhanga.github.io/VideoBanana/)
 [![ChatVE-Bench](https://img.shields.io/badge/Dataset-ChatVE--Bench-ffc107?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/datasets/JiayiZhang14/ChatVE-Bench)
 
@@ -14,6 +14,7 @@ Jiayi Zhang<sup>1</sup>, Xiangbo Gao<sup>2</sup>, Vardhan Dongre<sup>3</sup>, Fr
 
 ## 🔥 News
 
+- **[2026-12]** The VideoBanana paper is on [arXiv](https://arxiv.org/abs/2611.35928).
 - **[2026-11]** ChatVE-Bench is released on [Hugging Face](https://huggingface.co/datasets/JiayiZhang14/ChatVE-Bench).
 
 ## ✅ Release Plan
@@ -99,7 +100,7 @@ python -m chatve_bench.evaluate --bench ChatVE-Bench \
   title   = {VideoBanana: Agentic Multi-Turn Conversational Video Editing},
   author  = {Zhang, Jiayi and Gao, Xiangbo and Dongre, Vardhan and
              Dernoncourt, Franck and Rossi, Ryan A. and Tu, Zhengzhong},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2611.35928},
   year    = {2026}
 }
 ```
